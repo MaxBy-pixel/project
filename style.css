@@ -1,0 +1,256 @@
+header {
+    background-image: url(./images/background-hero.jpg);
+    width: 375px;
+    height: 1104px;
+    background-position: center;
+    background-size: cover;
+}
+.hero {
+    display: flex;
+    align-items: center;
+}
+.hero-texta {
+    margin: 10px;
+    font-size: 20px;
+    font-family: "Roboto", sans-serif;
+    color: #FFFFFF;
+}
+.hero-textb {
+    margin: 10px;
+    font-size: 20px;
+    font-family: "Roboto", sans-serif;
+    color: ghostwhite;
+}
+.hero-textdiv {
+    margin: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.hero-bckg {
+    margin: 0px;
+    padding: 0px;
+}
+.bootstrap {
+    display: flex;
+    justify-content: right;
+    gap: 15px;
+    margin: 30px;
+    color: #FFFFFF;
+    font-size: 24px;
+}
+.bi-thermometer-sun {
+    font-size: 40px;
+}
+.bi-thermometer-sun {
+    color: #FFFFFF;
+}
+.hero-solutions {
+    color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 59px;
+    margin: 10px;
+}
+.btn {
+    display: flex;
+    justify-content: center;
+    margin: 0 10px;
+}
+.button {
+    height: 50px;
+    width: 315px;
+    border-radius: 108px;
+    color: white;
+    background-color: #DD2242;
+    border-style: none;
+}
+.button:hover {
+    transition: 1500ms;
+    background-color: #FFFFFF;
+    color: #DD2242;
+}
+.box {
+    width: 314px;
+    height: 472px;
+    background-color: #000000;
+    display: flex;
+    margin: 30px;
+    flex-direction: column;
+    opacity: 0.6;
+}
+.box-dire {
+    margin: 10px 20px;
+    
+}
+.first {
+    color: #DD2242;
+}
+.second {
+    color: #FFFFFF;
+}
+.video-place {
+    display: flex;
+    justify-content: center;
+}
+.image-place {
+    height: 150px;
+    width: 800px;
+}
+.main-box {
+        background-image: url(./images/mountain.webp);
+    width: 375px;
+    height: 1104px;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(1, 10, 32, 1);
+}
+.main-concent {
+    display: flex;
+    justify-content: center;
+}
+.image-walking {
+    margin: 10px;
+}
+.main-color {
+    display: flex;
+    justify-content: left;
+    color: #FFFFFF;
+    flex-direction: column;
+    margin: 0px 30px;
+    font-weight: 700;
+      font-family: "DM Sans", sans-serif;
+      font-size: 40px;
+}
+.main-span {
+     display: flex;
+    justify-content: left;
+    color: #FFFFFF;
+    flex-direction: column;
+     font-size: 16px;
+     font-weight: 400;
+}
+.button-main {
+       height: 72px;
+    width: 314px;
+    border-radius: 108px;
+    color: white;
+    background-color: #DD2242;
+    border-style: none;
+    font-size: 18px;
+}
+.btn-main {
+    display: flex;
+    justify-content: center;
+    margin: 30px 4px;
+}
+.main-box-type {
+     background-position: center;
+    background-size: cover;
+      background-image: url(./images/mountain.webp);
+    width: 375px;
+    height: 754.9310302734375px;
+    background-color: rgba(1, 10, 32, 1);
+}
+.main-box-mountine {
+    background-position: center;
+    background-size: cover;
+    background-image: url(./images/bigmounain.webp);
+    margin: 0px;
+    background-color: rgba(1, 10, 32, 1);
+      width: 375px;
+    height: 2063px;
+}
+.span-direcrion {
+    margin: 0px 0px 0px 35px;
+}
+.main-color-exlopre {
+display: flex;
+justify-content: center;
+flex-direction: column;
+margin: 0px 0px 0px 100px;
+color: #010A20;
+    font-family: "DM Sans", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+}
+.image-direcrion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image-row {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0px;
+}
+.main-box-mountinei {
+    background-image:  url(./images/bigmounain.webp);
+     background-position: center;
+    background-size: cover;
+    height: 929px;
+    width: 376px;
+    background-color: rgba(1, 10, 32, 1);
+}
+.numbers {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    color: #FFFFFF;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "DM Sans", sans-serif;
+}
+.span-direcriono {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 10px 0px 0px 0px;
+}
+.nmbr {
+    display: flex;
+    font-size: 40px;
+    font-weight: 700;
+    color: #DD2242;
+    justify-content: center;
+    margin: 10px 0px 0px 0px;
+}
+.direction-margin {
+    margin: px 0px 0px 0px;
+}
+.box-bio {
+    height: 741px;
+    background-color: #FFFFFF;
+    width: 1105px;
+}
+.bio-decor {
+    display: flex;
+       justify-content: center;
+       flex-direction: column;
+       align-items: center;
+        background-image: url(/images/left-decor.webp);
+        width: 375px;
+        height: 741px;
+        color: #000000;
+        font-weight: 700;
+        font-size: 40px;
+           font-family: "DM Sans", sans-serif;
+        
+}
+.bio-decora {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+         background-image: url(/images/right-decor.webp);
+        width: 375px;
+        height: 741px;
+        font-size: 16px;
+        font-weight: 400;
+}
